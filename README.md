@@ -1,16 +1,16 @@
-## Hi there 👋
+# Sup, I'm Pretzel541 📝
 
-<!--
-**Pretzel541/Pretzel541** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Weekend hacker. Open-source maintainer.
 
-Here are some ideas to get you started:
+**Toolbox:** Lua, R, Python & pandas, Java, C, Perl
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I'm into
+
+- open source
+- type systems
+- web performance
+
+### When I'm not coding
+
+- Loves camping
+- Usually outside when the weather cooperates
